@@ -3,35 +3,38 @@
 Pour obtenir le temps de cycle désirer pour les différent Timer. Le presceler et le nombre de pas peuvent être modifier. Sachant que le timer fonctionne en 16bit, le nombre de pas ne dois pas dépasser la valeur de 65535 : 
 ### Timer 1
  Parametre :
- tcycle : 20ms
- fmicro : 80MHz
-presceler : 64
+  tcycle : 20ms
+ / fmicro : 80MHz
+ / presceler : 64
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (20ms * 80MHz / 64) - 1 = 24999
 ### Timer 2
 Parametre :
- fPWM : 40kHz
- fmicro : 80MHz
- presceler : 1
+  fPWM : 40kHz
+ / fmicro : 80MHz
+ / presceler : 1
 
 tcycle = 1/fPWM = 1/40kHz = 25us
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (25us * 80MHz / 1) - 1 = 1999
 ### Timer 3
 Parametre :
- tcycle : 7ms
- fmicro : 80MHz
- presceler : 16
+  tcycle : 7ms
+ / fmicro : 80MHz
+ / presceler : 16
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (7ms * 80MHz / 16) - 1 = 34999
 ### Timer 4
 Parametre :
- tcycle : 35us
- fmicro : 80MHz
- presceler : 1
+  tcycle : 35us
+ / fmicro : 80MHz
+ / presceler : 1
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (35us * 80MHz / 1) - 1 = 2799
 ## Formule et calcule des valeur de configurations des OC : 
+Parametre utilisé :
+<img width="578" height="444" alt="image" src="https://github.com/user-attachments/assets/db63d5c8-27cb-4334-bf77-a41e4fe4de53" />
+
 
 ## Formule et calcule des valeur l'établissement des rapports cycliques : 
 
