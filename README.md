@@ -3,8 +3,11 @@
 Pour obtenir le temps de cycle désirer pour les différent Timer. Le presceler et le nombre de pas peuvent être modifier. Sachant que le timer fonctionne en 16bit, le nombre de pas ne dois pas dépasser la valeur de 65535 : 
 ### Timer 1
 Parametre :
+
 tcycle : 20ms
+
 fmicro : 80MHz
+
 presceler : 64
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (20ms * 80MHz / 64) - 1 = 24999
