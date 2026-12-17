@@ -60,13 +60,13 @@ pulse width = (tmillieu/1ticks) - 1 = (1.5ms/200ns) - 1 = 7500
 **Parametre :**
 
  
-PWM_Moteur = (pData->absSpeed * 2000) / 100;
+PWM_Moteur = (pData->absSpeed * nombredepastimer2) / 100%;= (pData->absSpeed * 2000) / 100;
 
 ### Pour le servomoteur :
 **Parametre :**
 
  
-PWM_Servo = 600 + (pData->absAngle * 1800) / 180;
+PWM_Servo = impulsionsmin + (pData->absAngle * deltaimpulsions) / anglemax = 600 + (pData->absAngle * 1800) / 180 
 
 ## Analyse de l'effet sur les marqueurs d'interruptions lorsque les deux interruptions sont au même niveau de priorité :
 
