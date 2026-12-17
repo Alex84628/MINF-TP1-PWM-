@@ -37,16 +37,22 @@ Parametre utilisé :
 <img width="578" height="444" alt="image" src="https://github.com/user-attachments/assets/db63d5c8-27cb-4334-bf77-a41e4fe4de53" />
 
 OC2 pulse width :
+**Parametre :**
+  Timer 2 Nombre de pas : 1999
 
+pulse width = (Timer 2 Nombre de pas/2) - 1 = 1999/2 = 999
 OC3 pulse width :
 **Parametre :**
   fmicro : 80MHz
  / presceler : 1
  / impulsionMin : 600ms
  / presceler : 1
+ 
 1tick = prescaler/Fmicro = 16/80MHz=200ns
+
 Avec 2.4->0.6 => tmillieu = 1.5ms
-pulse width = tmillieu/1ticks = 1.5ms/200ns = 7500
+
+pulse width = (tmillieu/1ticks) - 1 = (1.5ms/200ns) - 1 = 7500
 
 ## Formule et calcule des valeur l'établissement des rapports cycliques : 
 
