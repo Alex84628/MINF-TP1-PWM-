@@ -10,28 +10,41 @@ fmicro : 80MHz
 
 presceler : 64
 
+
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (20ms * 80MHz / 64) - 1 = 24999
 ### Timer 2
 Parametre :
+
 fPWM : 40kHz
+
 fmicro : 80MHz
+
 presceler : 1
+
 
 tcycle = 1/fPWM = 1/40kHz = 25us
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (25us * 80MHz / 1) - 1 = 1999
 ### Timer 3
 Parametre :
+
 tcycle : 7ms
+
 fmicro : 80MHz
+
 presceler : 16
+
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (7ms * 80MHz / 16) - 1 = 34999
 ### Timer 4
 Parametre :
+
 tcycle : 35us
+
 fmicro : 80MHz
+
 presceler : 1
+
 
 tcycle = 1/fPWM = 1/40kHz = 25us
 
