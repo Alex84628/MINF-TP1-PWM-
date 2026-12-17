@@ -55,7 +55,18 @@ Avec 2.4->0.6 => tmillieu = 1.5ms
 
 pulse width = (tmillieu/1ticks) - 1 = (1.5ms/200ns) - 1 = 7500
 
-## Formule et calcule des valeur l'établissement des rapports cycliques : 
+## Formule et calcule des valeur l'établissement des rapports cycliques :
+### Pour le moteur DC :
+**Parametre :**
+
+ 
+PWM_Moteur = (pData->absSpeed * 2000) / 100;
+
+### Pour le servomoteur :
+**Parametre :**
+
+ 
+PWM_Servo = 600 + (pData->absAngle * 1800) / 180;
 
 ## Analyse de l'effet sur les marqueurs d'interruptions lorsque les deux interruptions sont au même niveau de priorité :
 
