@@ -25,7 +25,7 @@ Parametre :
 
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (7ms * 80MHz / 16) - 1 = 34999
 ### Timer 4
-Parametre :
+**Parametre :**
   tcycle : 35us
  / fmicro : 80MHz
  / presceler : 1
@@ -33,6 +33,7 @@ Parametre :
 Nombre de pas = (tcycle * fmicro / presceler) - 1 = (35us * 80MHz / 1) - 1 = 2799
 ## Formule et calcule des valeur de configurations des OC : 
 Parametre utilisé :
+
 <img width="578" height="444" alt="image" src="https://github.com/user-attachments/assets/db63d5c8-27cb-4334-bf77-a41e4fe4de53" />
 
 
