@@ -41,6 +41,7 @@ OC2 pulse width :
   Timer 2 Nombre de pas : 1999
 
 pulse width = (Timer 2 Nombre de pas/2) - 1 = 1999/2 = 999
+
 OC3 pulse width :
 **Parametre :**
   fmicro : 80MHz
